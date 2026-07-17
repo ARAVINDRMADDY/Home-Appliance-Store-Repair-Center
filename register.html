@@ -53,13 +53,30 @@
 </head>
 <body class="font-sans antialiased bg-brand-light dark:bg-brand-dark h-screen overflow-x-hidden flex flex-col transition-colors duration-300">
 
-  
-
   <div class="absolute top-20 start-10 w-72 h-72 bg-accent/10 rounded-full blur-3xl animate-pulse pointer-events-none"></div>
   <div class="absolute bottom-20 end-10 w-96 h-96 bg-brand-muted/20 dark:bg-white/5 rounded-full blur-3xl animate-pulse pointer-events-none" style="animation-delay: 1.5s;"></div>
 
-  <div class="flex-1 flex items-center justify-center p-4 pt-[110px] pb-10">
-    <div class="w-full max-w-sm">
+  <div class="flex-1 overflow-y-auto flex flex-col items-center p-4">
+    
+    <div class="w-full max-w-sm flex justify-end mb-4 mt-auto z-50">
+      <div class="flex items-center gap-4">
+        <button id="theme-toggle" class="relative w-[72px] h-[34px] flex items-center bg-gray-200 dark:bg-[#1E293B] rounded-full p-1 transition-colors duration-300 focus:outline-none border border-gray-300 dark:border-gray-700 overflow-hidden" title="Toggle Theme">
+          <span class="text-[9px] font-medium text-gray-500 absolute end-2.5 dark:opacity-0 transition-opacity duration-300 tracking-wider">LIGHT</span>
+          <span class="text-[9px] font-medium text-accent absolute start-2.5 opacity-0 dark:opacity-100 transition-opacity duration-300 tracking-wider">DARK</span>
+          
+          <div class="w-[24px] h-[24px] bg-white dark:bg-brand-dark border border-gray-200 dark:border-gray-600 rounded-full shadow-sm transform transition-transform duration-300 flex items-center justify-center rtl:dark:-translate-x-[38px] ltr:dark:translate-x-[38px] dark:translate-x-[38px] z-10">
+            <i class="fas fa-sun text-[11px] text-accent dark:hidden block"></i>
+            <i class="fas fa-moon text-[11px] text-accent hidden dark:block"></i>
+          </div>
+        </button>
+        
+        <button id="rtl-toggle" class="text-xs font-medium text-gray-400 hover:text-accent transition-colors duration-300" title="Toggle RTL">
+          RTL
+        </button>
+      </div>
+    </div>
+
+    <div class="w-full max-w-sm mb-auto">
       
       <div class="bg-white dark:bg-[#1E293B] shadow-2xl p-6 md:p-8 border border-gray-200 dark:border-gray-800 animate-fade-in relative z-10 group rounded-2xl">
 
